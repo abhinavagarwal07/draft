@@ -844,7 +844,7 @@ namespace std {
     bool stop_requested() const noexcept;
     bool stop_possible() const noexcept;
 
-    bool operator==(const stop_token& rhs) noexcept = default;
+    bool operator==(const stop_token& rhs) const noexcept = default;
 
   private:
     shared_ptr<@\unspec@> @\exposid{stop-state}@;                           // \expos
@@ -923,7 +923,7 @@ namespace std {
     bool stop_requested() const noexcept;
     bool request_stop() noexcept;
 
-    bool operator==(const stop_source& rhs) noexcept = default;
+    bool operator==(const stop_source& rhs) const noexcept = default;
 
   private:
     shared_ptr<@\unspec@> @\exposid{stop-state}@;                         // \expos
